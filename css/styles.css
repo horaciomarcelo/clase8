@@ -1,0 +1,109 @@
+/* Reset de css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* Sin congiguracion el rem vale: */
+  /* 1rem = 16px */
+
+  /* Para que 1 rem = 10px */
+  font-size: 62.5%;
+}
+
+
+/*
+    ==============================
+    estilos para las tipografias
+    =============================
+*/
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('../fonts/BebasNeue-Regular.woff2') format('woff2'),
+         url('../fonts/BebasNeue-Regular.woff') format('woff');
+    font-weight: normal; /* Establece el grosor normal de la fuente. */
+    font-style: normal; /* Establece el estilo de la fuente (normal, no cursiva). */
+}
+
+
+
+body {
+  font-family: 'Bebas Neue';
+  background-color: rgb(213, 208, 208);
+}
+
+/* selecciono mas de un selector a la vez para aplicar mismos estilos */
+.header,
+.footer {
+  background-color: antiquewhite;
+  /* le doy al header y footer 10vh para darle 80 al main */
+  /* esto lo hago provisoriamente, pero podemos no querer que el footer */
+  height: 10vh;
+}
+
+/* Algunas clases con BEM, a modo ejemplo */
+.header__logo {
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Algunas clases con BEM, a modo ejemplo */
+.header__nav {
+  background-color: rgb(221, 223, 223);
+}
+
+.header__nav ul {
+  /* quitamos las viñetas de la lista (si no tuvieramos el reset de css, las verian) */
+  list-style: none;
+}
+.header__nav ul li {
+  font-size: 2rem;
+}
+
+main {
+  /* cuando establecemos un espacio determinado para header, main y footer puede haber desbordes */
+  /* por ahora les dimos vh solo para ver como tenemos esas grandes secciones separadas */
+  border: 2px solid green;
+  width: 100%;
+  height: 80vh;
+}
+
+.titulo-home {
+  color: blueviolet;
+  font-size: 8rem;
+  text-align: center;
+}
+
+p {
+  font-size: 2rem;
+  border: 2px solid red;
+  cursor: pointer;
+}
+
+.productos-home h2 {
+  font-size: 5rem;
+}
+
+.productos-home img {
+  width: 30rem;
+}
+
+/* .footer {
+  background-color: antiquewhite;
+} */
+
+.footer p {
+  color: blue;
+  text-align: center;
+}
+
+footer nav ul {
+  /* quitamos las viñetas de la lista (si no tuvieramos el reset de css, las verian) */
+  list-style: none;
+}
+
+footer nav ul li {
+  font-size: 2rem;
+}
